@@ -104,3 +104,7 @@ Se reemplazaron las guías largas y el script de PowerShell por este README,
 - Michael Franco ([@michfranko](https://github.com/michfranko))
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
